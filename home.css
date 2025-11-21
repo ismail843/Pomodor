@@ -1,0 +1,52 @@
+body{
+     background-color: black;
+}
+
+.container{
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+   
+
+}
+h1.title{
+    font-size: 6rem;
+    margin-bottom: 10px;
+    color:white;
+} 
+p{
+    font-size: 20rem;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    display: block;
+    display: flex;
+    color: whitesmoke;
+    justify-content: center;
+    background-color: rgb(31, 25, 25);
+
+}  
+
+button{
+    font-size: 1.5em;
+    padding: 10px 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+button#start{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button#stop{
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button#reset{
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
